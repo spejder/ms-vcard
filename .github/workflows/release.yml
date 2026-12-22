@@ -10,7 +10,8 @@ permissions:
   contents: write
   packages: write
 jobs:
-  bump-version:
+  release:
+    name: Tag and publish
     # workflow_run fires on every completed run, also a failed one.
     if: github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-24.04
